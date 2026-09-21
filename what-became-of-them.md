@@ -236,3 +236,17 @@ One symmetry to carry with you. The immortal bard of Darujhistan — present thr
 ---
 
 *Compiled 2026-08-15 · Companion to `forge-of-darkness-primer.md` — full spoilers for MBotF and NotME; none for* Fall of Light.
+
+---
+
+## Appendix: A Field Guide to the Giant-Kin
+
+Three names, one family tree, different distances from the root:
+
+**Thel Akai** — the elder root race, contemporaries of the Jaghut and Azathanai, which is why they alone of the three appear in the Kharkanas books. True giants, near-ageless, culturally defined by laughter — the refusal to give sorrow the last word — hence the standing joke in *The Crippled God* that they joined Hood's war on death "for the laugh." Gone as a people by the Malazan era; everything giant-shaped descends from them.
+
+**Thelomen Toblakai** — not two races but one compound umbrella name for the diminished mortal descendant lines; continents use different halves of it casually. Beneath it: the **Teblor** of Genabackis (Karsa Orlong's bred-down mountain tribes and their Seven Faces in the Rock, whose true nature *House of Chains* reveals); the **Tarthenal** of Lether (Ublala Pung's conquered underclass, with the monstrous Seregahl in their blood); the **Fenn** of Quon Tali (mentioned more than seen). Smaller and shorter-lived than their ancestors, but the old blood runs strong — Karsa and Ublala are both arguments that the dilution is reversible.
+
+**Trell** — Mappo Runt's people: heavy-shouldered, bristle-maned, tusked — visibly less human than a Teblor. Pastoral nomads of the odhans west of Seven Cities, broken in genocidal wars by the Nemil and surviving in penned enclaves by *The Bonehunters*. The main ten group them with the giant-kin but conspicuously never derive them — they don't slot under the Thelomen Toblakai umbrella the way Teblor and Tarthenal do. That blank is Kharkanas-era territory; keep the question in your pocket as you read the trilogy.
+
+Not giant-kin, despite appearances: the **Jhag** (Icarium's kind) are Jaghut half-bloods, a different elder race entirely; the **Barghast** are the furthest-diluted cousins, old Thelomen-family blood mixed heavily toward human (the Moranth their estranged kin), their own people for so long that nobody in-world counts them as giants.
